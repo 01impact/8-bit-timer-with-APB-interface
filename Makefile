@@ -6,7 +6,7 @@
 ##################################################################################################
 #Define variables
 TESTNAME 	?= default_value_test
-TB_NAME 	?= fake_overflow
+TB_NAME 	?=    ## add test name here
 RADIX		?= hexadecimal
 REGRESS_LIST	?= regress.list
 SRCLIST_V_T	?= compile
