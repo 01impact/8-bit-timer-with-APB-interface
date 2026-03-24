@@ -1,0 +1,72 @@
+# =========================
+# QuestaSim / ModelSim
+# =========================
+
+# Default compiled library
+work/
+questa_lib/
+modelsim_lib/
+
+# Session / project files
+transcript
+vsim.wlf
+modelsim.ini
+*.mpf
+*.mti
+*.ini.bak
+
+# Coverage databases / reports
+*.ucdb
+covhtmlreport/
+coverage/
+cov_work/
+
+# Waveform / dump files
+*.wlf
+*.vcd
+*.vpd
+*.fsdb
+*.asdb
+
+# Log / transcript / temp outputs
+*.log
+*.jou
+*.bak
+*.tmp
+*.out
+
+# Generated simulation executables / binaries
+simv
+simv.daidir/
+
+# UVM / DPI / compile leftovers
+csrc/
+DVEfiles/
+*.o
+*.so
+*.a
+
+# TCL / DO generated outputs
+*.stackdump
+
+# =========================
+# Editor / OS junk
+# =========================
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+.vscode/
+.idea/
+
+# =========================
+# Optional: ignore generated docs only
+# Keep this commented if you WANT docs in repo
+# =========================
+
+# docs/generated/
+# waves/
+# reports/
